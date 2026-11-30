@@ -1,0 +1,6 @@
+{
+  "name": "ShortCut AI",
+  "description": "Free bilingual Arabic and English AI video highlight cutter and auto-formatter for Gaming, Educational, and Viral Reels/TikTok clips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
